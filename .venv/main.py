@@ -4,3 +4,4 @@ print("Learn git with Python")
 #git init — команда для создания нового локального репозитория Git
 #git status -
 #git commit - m ''    - сохранить
+print("Learn git with Python")
